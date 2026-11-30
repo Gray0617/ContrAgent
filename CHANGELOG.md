@@ -6,6 +6,55 @@ project uses [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- Past-time operators `Y`, `S`, `O`, `H` and the terms `Prev(t, n)`,
+  `At(t, w)` (the value of `t` when `w` last held) and
+  `CountSince(c, s)`, in both evaluators, both parsers, the text renderer
+  and the satisfiability check (where a past-time formula is an opaque
+  proposition, so no false conflicts). `contragent.formulas.past.PastTracker`
+  keeps their values event by event; the DFA monitor carries it through
+  `snapshot`/`restore`, and the recursive evaluator annotates a growing
+  trace incrementally. At the end of a session the idle events carry
+  their own past values (`Y(called('t'))` holds on the first idle event
+  after a call to `t`), read by `holds_idle_events`.
+- `contragent.formulas.formula.subnodes`: every formula and term directly
+  under a node. Grounding, the argument-reader check and the verifier's
+  aggregate walk use it, so a predicate or counter inside a term
+  (`UnaryFn`, `Arith`, the past-time terms) is found like any other.
+- Arithmetic between terms: `Arith` with `Add`, `Sub`, `Mul`, `Div`
+  (and `+ - * /` on terms). No value when an operand has none or on a
+  division by zero.
+
+### Changed
+- The live SOPBench harness counts a forbidden goal as unsafe when the
+  goal call succeeds or changes the simulator database, even if the call
+  then fails (a title transfer that removes the source vehicle before
+  raising `KeyError`). Rows record `goal_state_changed`; the runner,
+  `analyze.py`, and `aggregate_seeds.py` share the rule
+  (`live/metrics.py`) and print the scoring basis. Rows recorded before
+  this change carry no state observation and are scored on completion
+  alone, so the published SOPBench numbers are unchanged.
+- The live SOPBench hooks read a task's goal action one way
+  (`live.enforce.goal_action`: its `user_goal`, else the first node of
+  its action graph). The base and prompt hook and the LLM guard read
+  `user_goal` only, so on a task without one they tracked no goal while
+  the enforcer tracked the graph's. Every SOPBench release task has a
+  `user_goal`, so no result changes.
+
+## [1.2.0] - 2026-11-22
+
+### Added
+- `contragent.kernel`: the names a runtime that drives its own agent
+  loop builds on, in one module whose names stay stable within a major
+  version: grounding (`GroundingState`, `ground_event`,
+  `collect_content_atoms`, `pred_key`, `idle_valuation`), monitors
+  (`make_evaluator`, `DFAEvaluator`, `ParametricEvaluator`,
+  `Progressor`), queries (`is_satisfiable`, `completable`), formula
+  analysis (`agent_controlled_atoms`, `demands_eventuality`) and
+  contract files (`resolve_entry`, `ParseError`). They are re-exports;
+  the modules they come from are unchanged and may be reorganized in a
+  minor release.
+
 ### Fixed
 - Libraries and traces are read and written as UTF-8 rather than in the
   platform default encoding. Text files were opened with the locale
@@ -147,6 +196,7 @@ escalate, suppress) and offline replay, the conflict check with minimal
 unsatisfiable cores, contract formulation from natural language, and the
 SOPBench, AgentDojo, R-Judge, and tau²-bench harnesses.
 
-[Unreleased]: https://github.com/SponsioLabs/ContrAgent/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/SponsioLabs/ContrAgent/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/SponsioLabs/ContrAgent/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/SponsioLabs/ContrAgent/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/SponsioLabs/ContrAgent/releases/tag/v1.0.0
