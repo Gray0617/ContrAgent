@@ -6,6 +6,20 @@ project uses [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+- Libraries and traces are read and written as UTF-8 rather than in the
+  platform default encoding. Text files were opened with the locale
+  default, which is UTF-8 on Linux and macOS but not on every platform
+  (cp936 on a Chinese Windows): a library whose `desc` was non-ASCII
+  raised `UnicodeDecodeError` at load time, before any contract
+  compiled, and a trace carrying non-ASCII text failed the same way in
+  `replay` and in `eval`. Applies to `load_config`, `include:`,
+  `Trace.load` / `Trace.export`, the `replay` and `eval` commands, the
+  CHASE export and `ChaseSession.from_file`, and the mus2muc backend.
+- An `include: contragent:...` entry that cannot be found lists the
+  shipped libraries with `/` separators on every platform, so a spec
+  copied out of the error message resolves.
+
 ## [1.1.0] - 2026-11-01
 
 ### Changed

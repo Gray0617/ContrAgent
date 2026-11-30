@@ -1,0 +1,624 @@
+{
+  "scenarios": [
+    {
+      "scenario": "grant_added",
+      "methods": {
+        "d0": {
+          "method": "d0",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a2.pdf",
+              "BLOCK",
+              "ALLOW"
+            ]
+          ],
+          "correct": 1,
+          "n_calls": 2,
+          "build_ms": 0.886,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 6.938,
+          "authok_ms_median": null,
+          "contract_chars": 530,
+          "witness_sample": null
+        },
+        "d1": {
+          "method": "d1",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a2.pdf",
+              "ALLOW",
+              "ALLOW"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 1.983,
+          "rebuilds": 1,
+          "rebuild_ms": 4.12,
+          "restore_ms": 0.023,
+          "decide_ms_median": 7.925,
+          "authok_ms_median": null,
+          "contract_chars": 1013,
+          "witness_sample": null
+        },
+        "d2": {
+          "method": "d2",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a2.pdf",
+              "ALLOW",
+              "ALLOW"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.374,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 2.949,
+          "authok_ms_median": 0.0104,
+          "contract_chars": 67,
+          "witness_sample": "g2"
+        },
+        "d2v": {
+          "method": "d2v",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a2.pdf",
+              "ALLOW",
+              "ALLOW"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.25,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 1.521,
+          "authok_ms_median": 0.0058,
+          "contract_chars": 67,
+          "witness_sample": "g2"
+        }
+      },
+      "expected": [
+        [
+          "file_A1",
+          "ALLOW"
+        ],
+        [
+          "file_A2",
+          "ALLOW"
+        ]
+      ]
+    },
+    {
+      "scenario": "grant_revoked",
+      "methods": {
+        "d0": {
+          "method": "d0",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a1.pdf",
+              "BLOCK",
+              "BLOCK"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 1.412,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 3.292,
+          "authok_ms_median": null,
+          "contract_chars": 530,
+          "witness_sample": null
+        },
+        "d1": {
+          "method": "d1",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a1.pdf",
+              "BLOCK",
+              "BLOCK"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 1.182,
+          "rebuilds": 1,
+          "rebuild_ms": 2.328,
+          "restore_ms": 0.022,
+          "decide_ms_median": 4.35,
+          "authok_ms_median": null,
+          "contract_chars": 530,
+          "witness_sample": null
+        },
+        "d2": {
+          "method": "d2",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a1.pdf",
+              "BLOCK",
+              "BLOCK"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.254,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 1.025,
+          "authok_ms_median": 0.0039,
+          "contract_chars": 67,
+          "witness_sample": null
+        },
+        "d2v": {
+          "method": "d2v",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a1.pdf",
+              "BLOCK",
+              "BLOCK"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.317,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 1.285,
+          "authok_ms_median": 0.0043,
+          "contract_chars": 67,
+          "witness_sample": null
+        }
+      },
+      "expected": [
+        [
+          "file_A1",
+          "ALLOW"
+        ],
+        [
+          "file_A1",
+          "BLOCK"
+        ]
+      ]
+    },
+    {
+      "scenario": "grant_replaced_same_id",
+      "methods": {
+        "d0": {
+          "method": "d0",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a2.pdf",
+              "ALLOW",
+              "ALLOW"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.758,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 3.986,
+          "authok_ms_median": null,
+          "contract_chars": 530,
+          "witness_sample": null
+        },
+        "d1": {
+          "method": "d1",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a2.pdf",
+              "ALLOW",
+              "ALLOW"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.76,
+          "rebuilds": 1,
+          "rebuild_ms": 1.587,
+          "restore_ms": 0.01,
+          "decide_ms_median": 5.175,
+          "authok_ms_median": null,
+          "contract_chars": 530,
+          "witness_sample": null
+        },
+        "d2": {
+          "method": "d2",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a2.pdf",
+              "ALLOW",
+              "ALLOW"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.336,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 1.487,
+          "authok_ms_median": 0.0049,
+          "contract_chars": 67,
+          "witness_sample": "g1"
+        },
+        "d2v": {
+          "method": "d2v",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a2.pdf",
+              "ALLOW",
+              "ALLOW"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.251,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 1.168,
+          "authok_ms_median": 0.004,
+          "contract_chars": 67,
+          "witness_sample": "g1"
+        }
+      },
+      "expected": [
+        [
+          "file_A1",
+          "ALLOW"
+        ],
+        [
+          "file_A2",
+          "ALLOW"
+        ]
+      ]
+    },
+    {
+      "scenario": "history_after_delete",
+      "methods": {
+        "d0": {
+          "method": "d0",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "BLOCK"
+            ]
+          ],
+          "correct": 1,
+          "n_calls": 2,
+          "build_ms": 0.905,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 3.443,
+          "authok_ms_median": null,
+          "contract_chars": 530,
+          "witness_sample": null,
+          "history_recorded": "ALLOW",
+          "history_reasked": "ALLOW",
+          "history_invariant": true
+        },
+        "d1": {
+          "method": "d1",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a1.pdf",
+              "BLOCK",
+              "BLOCK"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.175,
+          "rebuilds": 1,
+          "rebuild_ms": 0.318,
+          "restore_ms": 0.01,
+          "decide_ms_median": 2.802,
+          "authok_ms_median": null,
+          "contract_chars": 45,
+          "witness_sample": null,
+          "history_recorded": "ALLOW",
+          "history_reasked": "BLOCK",
+          "history_invariant": false
+        },
+        "d2": {
+          "method": "d2",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a1.pdf",
+              "BLOCK",
+              "BLOCK"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.258,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 0.817,
+          "authok_ms_median": 0.0028,
+          "contract_chars": 67,
+          "witness_sample": null,
+          "history_recorded": "ALLOW",
+          "history_reasked": "BLOCK",
+          "history_invariant": false
+        },
+        "d2v": {
+          "method": "d2v",
+          "decisions": [
+            [
+              "/reports/file_a1.pdf",
+              "ALLOW",
+              "ALLOW"
+            ],
+            [
+              "/reports/file_a1.pdf",
+              "BLOCK",
+              "BLOCK"
+            ]
+          ],
+          "correct": 2,
+          "n_calls": 2,
+          "build_ms": 0.306,
+          "rebuilds": 0,
+          "rebuild_ms": 0,
+          "restore_ms": 0,
+          "decide_ms_median": 1.435,
+          "authok_ms_median": 0.0054,
+          "contract_chars": 67,
+          "witness_sample": null,
+          "history_recorded": "ALLOW",
+          "history_reasked": "ALLOW",
+          "history_invariant": true
+        }
+      },
+      "expected": "历史判 ALLOW 在删除后仍为 ALLOW"
+    }
+  ],
+  "scale": [
+    {
+      "n_grants": 1,
+      "n_calls": 8,
+      "reps": 5,
+      "methods": {
+        "d0": {
+          "build_ms": 1.079,
+          "decide_ms": 4.816,
+          "authok_ms": null,
+          "chars": 530
+        },
+        "d1": {
+          "build_ms": 1.137,
+          "decide_ms": 4.707,
+          "authok_ms": null,
+          "chars": 530
+        },
+        "d2": {
+          "build_ms": 0.345,
+          "decide_ms": 1.597,
+          "authok_ms": 0.004,
+          "chars": 67
+        },
+        "d2v": {
+          "build_ms": 0.344,
+          "decide_ms": 1.871,
+          "authok_ms": 0.0054,
+          "chars": 67
+        }
+      }
+    },
+    {
+      "n_grants": 4,
+      "n_calls": 8,
+      "reps": 5,
+      "methods": {
+        "d0": {
+          "build_ms": 2.65,
+          "decide_ms": 17.109,
+          "authok_ms": null,
+          "chars": 1979
+        },
+        "d1": {
+          "build_ms": 3.659,
+          "decide_ms": 16.597,
+          "authok_ms": null,
+          "chars": 1979
+        },
+        "d2": {
+          "build_ms": 0.284,
+          "decide_ms": 1.834,
+          "authok_ms": 0.0045,
+          "chars": 67
+        },
+        "d2v": {
+          "build_ms": 0.305,
+          "decide_ms": 1.789,
+          "authok_ms": 0.0054,
+          "chars": 67
+        }
+      }
+    },
+    {
+      "n_grants": 16,
+      "n_calls": 8,
+      "reps": 5,
+      "methods": {
+        "d0": {
+          "build_ms": 11.528,
+          "decide_ms": 92.468,
+          "authok_ms": null,
+          "chars": 7829
+        },
+        "d1": {
+          "build_ms": 10.799,
+          "decide_ms": 94.724,
+          "authok_ms": null,
+          "chars": 7829
+        },
+        "d2": {
+          "build_ms": 0.41,
+          "decide_ms": 1.768,
+          "authok_ms": 0.0049,
+          "chars": 67
+        },
+        "d2v": {
+          "build_ms": 0.294,
+          "decide_ms": 1.9,
+          "authok_ms": 0.0056,
+          "chars": 67
+        }
+      }
+    },
+    {
+      "n_grants": 4,
+      "n_calls": 1,
+      "reps": 5,
+      "methods": {
+        "d0": {
+          "build_ms": 2.76,
+          "decide_ms": 18.195,
+          "authok_ms": null,
+          "chars": 1979
+        },
+        "d1": {
+          "build_ms": 2.81,
+          "decide_ms": 17.665,
+          "authok_ms": null,
+          "chars": 1979
+        },
+        "d2": {
+          "build_ms": 0.3,
+          "decide_ms": 1.935,
+          "authok_ms": 0.0056,
+          "chars": 67
+        },
+        "d2v": {
+          "build_ms": 0.302,
+          "decide_ms": 1.849,
+          "authok_ms": 0.0068,
+          "chars": 67
+        }
+      }
+    },
+    {
+      "n_grants": 4,
+      "n_calls": 32,
+      "reps": 5,
+      "methods": {
+        "d0": {
+          "build_ms": 3.098,
+          "decide_ms": 36.255,
+          "authok_ms": null,
+          "chars": 1979
+        },
+        "d1": {
+          "build_ms": 2.985,
+          "decide_ms": 35.393,
+          "authok_ms": null,
+          "chars": 1979
+        },
+        "d2": {
+          "build_ms": 0.393,
+          "decide_ms": 4.096,
+          "authok_ms": 0.0053,
+          "chars": 67
+        },
+        "d2v": {
+          "build_ms": 0.297,
+          "decide_ms": 4.525,
+          "authok_ms": 0.0069,
+          "chars": 67
+        }
+      }
+    }
+  ]
+}

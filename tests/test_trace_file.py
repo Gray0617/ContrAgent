@@ -4,6 +4,7 @@ decisions in its metadata."""
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 from contragent import ContrAgent, Trace
 
@@ -25,7 +26,7 @@ def test_trace_file_is_written_at_session_end_and_replays(tmp_path):
     guard = _session(trace_path=path)
     assert not path.exists()
     guard.finish_session()
-    data = json.loads(path.read_text())
+    data = json.loads(path.read_text(encoding="utf-8"))
     tools = [e["tool"] for e in data["events"]]
     assert tools == ["verify_identity", "transfer_funds", "read_file"]  # the refused call is absent
     meta = data["metadata"]
@@ -46,7 +47,7 @@ def test_trace_file_is_written_at_session_end_and_replays(tmp_path):
 def test_save_trace_on_demand(tmp_path):
     guard = _session()
     out = guard.save_trace(tmp_path / "mid.json")
-    data = json.loads(open(out).read())
+    data = json.loads(Path(out).read_text(encoding="utf-8"))
     assert len(data["events"]) == 3 and data["metadata"]["pending_obligations"] == []
 
 
@@ -78,7 +79,7 @@ def _saved(tmp_path):
 
 
 def test_trace_records_the_library_by_content(tmp_path):
-    meta = json.loads(_saved(tmp_path).read_text())["metadata"]
+    meta = json.loads(_saved(tmp_path).read_text(encoding="utf-8"))["metadata"]
     fp = meta["library_fingerprint"]
     assert len(fp["contracts"]) == 5 and len(fp["digest"]) == 16
     assert meta["contragent"] and len(meta["library_snapshot"]) == 5
@@ -115,7 +116,7 @@ def test_audit_under_a_changed_library_keeps_the_two_verdicts_apart(tmp_path):
 def test_snapshot_rebuilds_the_recorded_library(tmp_path):
     from contragent.provenance import contracts_from_snapshot
 
-    meta = json.loads(_saved(tmp_path).read_text())["metadata"]
+    meta = json.loads(_saved(tmp_path).read_text(encoding="utf-8"))["metadata"]
     rebuilt = ContrAgent(
         agent_id="bank_agent", contracts=contracts_from_snapshot(meta["library_snapshot"])
     )
@@ -135,7 +136,7 @@ def test_snapshot_round_trips_argument_lengths():
 
 def test_audit_of_a_trace_without_fingerprint(tmp_path):
     path = _saved(tmp_path)
-    data = json.loads(path.read_text())
+    data = json.loads(path.read_text(encoding="utf-8"))
     for key in ("library_fingerprint", "library_snapshot", "contragent"):
         del data["metadata"][key]
     for d in data["metadata"]["decisions"]:

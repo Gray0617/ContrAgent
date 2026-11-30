@@ -1,0 +1,178 @@
+{
+  "environment": {
+    "python": "3.12.7",
+    "repeats": 7,
+    "sizes": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "note": "单工艺、交错重复；不外推复杂度"
+  },
+  "representability": {
+    "bounded_enumeration": "可表达：每条 grant 一组合取，条数与编写时的 grant 数相同",
+    "unbounded_existential": "不可表达：析取项数在编写时固定，无法覆盖会话中新增的 grant",
+    "measured": "冻结 4 条契约遇到第 5 条 grant 时，离线重算 Oracle=ALLOW、在线=BLOCK"
+  },
+  "maintainability": {
+    "chars_per_grant": 483,
+    "add_grant": "必须重新生成契约文本（+483 字符），或改用未冻结的库",
+    "revoke_grant": "契约文本不变；重注入 revoked 字段即可（已实现，见 state_tests）",
+    "expire_grant": "契约文本不变；now 每次调用重注入即可（已实现）",
+    "session_restart_required": false
+  },
+  "timing": [
+    {
+      "n": 1,
+      "formula_chars": 532,
+      "allowed": true,
+      "build_ms": {
+        "median": 0.469,
+        "p25": 0.435,
+        "p75": 0.607
+      },
+      "inject_grants_ms": {
+        "median": 0.657,
+        "p25": 0.584,
+        "p75": 0.722
+      },
+      "inject_call_ms": {
+        "median": 0.248,
+        "p25": 0.231,
+        "p75": 0.297
+      },
+      "decide_ms": {
+        "median": 0.378,
+        "p25": 0.369,
+        "p75": 0.542
+      },
+      "replay_ms": {
+        "median": 0.786,
+        "p25": 0.576,
+        "p75": 0.813
+      }
+    },
+    {
+      "n": 2,
+      "formula_chars": 1015,
+      "allowed": true,
+      "build_ms": {
+        "median": 0.658,
+        "p25": 0.512,
+        "p75": 0.773
+      },
+      "inject_grants_ms": {
+        "median": 1.188,
+        "p25": 1.094,
+        "p75": 1.598
+      },
+      "inject_call_ms": {
+        "median": 0.378,
+        "p25": 0.353,
+        "p75": 0.498
+      },
+      "decide_ms": {
+        "median": 0.561,
+        "p25": 0.506,
+        "p75": 0.593
+      },
+      "replay_ms": {
+        "median": 0.886,
+        "p25": 0.733,
+        "p75": 1.196
+      }
+    },
+    {
+      "n": 4,
+      "formula_chars": 1981,
+      "allowed": true,
+      "build_ms": {
+        "median": 1.132,
+        "p25": 0.985,
+        "p75": 1.349
+      },
+      "inject_grants_ms": {
+        "median": 3.121,
+        "p25": 2.661,
+        "p75": 3.492
+      },
+      "inject_call_ms": {
+        "median": 0.636,
+        "p25": 0.569,
+        "p75": 0.829
+      },
+      "decide_ms": {
+        "median": 0.914,
+        "p25": 0.781,
+        "p75": 0.942
+      },
+      "replay_ms": {
+        "median": 1.373,
+        "p25": 1.269,
+        "p75": 1.546
+      }
+    },
+    {
+      "n": 8,
+      "formula_chars": 3913,
+      "allowed": true,
+      "build_ms": {
+        "median": 2.233,
+        "p25": 2.026,
+        "p75": 3.127
+      },
+      "inject_grants_ms": {
+        "median": 9.851,
+        "p25": 8.602,
+        "p75": 11.166
+      },
+      "inject_call_ms": {
+        "median": 1.155,
+        "p25": 1.028,
+        "p75": 1.242
+      },
+      "decide_ms": {
+        "median": 1.576,
+        "p25": 1.322,
+        "p75": 2.006
+      },
+      "replay_ms": {
+        "median": 3.236,
+        "p25": 2.817,
+        "p75": 3.564
+      }
+    },
+    {
+      "n": 16,
+      "formula_chars": 7831,
+      "allowed": true,
+      "build_ms": {
+        "median": 3.486,
+        "p25": 3.273,
+        "p75": 3.636
+      },
+      "inject_grants_ms": {
+        "median": 31.245,
+        "p25": 30.737,
+        "p75": 32.809
+      },
+      "inject_call_ms": {
+        "median": 2.039,
+        "p25": 1.968,
+        "p75": 2.083
+      },
+      "decide_ms": {
+        "median": 2.643,
+        "p25": 2.358,
+        "p75": 2.785
+      },
+      "replay_ms": {
+        "median": 7.44,
+        "p25": 6.878,
+        "p75": 8.59
+      }
+    }
+  ]
+}

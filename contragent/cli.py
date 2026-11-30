@@ -104,7 +104,7 @@ def replay_cmd(trace_path: Path, config_path, original, agent_id, as_json) -> No
     from contragent.models.trace import Trace
     from contragent.provenance import contracts_from_snapshot
 
-    data = json.loads(trace_path.read_text())
+    data = json.loads(trace_path.read_text(encoding="utf-8"))
     trace = Trace.from_dict(data)
     meta = trace.metadata or {}
     agent_id = agent_id or meta.get("agent") or "agent"

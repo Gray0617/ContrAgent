@@ -1,0 +1,831 @@
+{
+  "d1v_vs": {
+    "rows": [
+      {
+        "scenario": "grant_added",
+        "method": "d0",
+        "correct": 1,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 530,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 11.49
+      },
+      {
+        "scenario": "grant_added",
+        "method": "d1",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 1013,
+        "rebuilds": 1,
+        "rebuild_ms": 6.163,
+        "restore_ms": 0.041,
+        "decide_ms": 10.783
+      },
+      {
+        "scenario": "grant_added",
+        "method": "d2",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 67,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 2.521
+      },
+      {
+        "scenario": "grant_added",
+        "method": "d2v",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 67,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 2.618
+      },
+      {
+        "scenario": "grant_added",
+        "method": "d1v",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": true,
+        "contract_chars": 1013,
+        "contract_versions": 2,
+        "contract_chars_total": 4635,
+        "rebuilds": 1,
+        "rebuild_ms": 5.395,
+        "restore_ms": 0.022,
+        "decide_ms": 11.241
+      },
+      {
+        "scenario": "grant_revoked",
+        "method": "d0",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 530,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 5.428
+      },
+      {
+        "scenario": "grant_revoked",
+        "method": "d1",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 530,
+        "rebuilds": 1,
+        "rebuild_ms": 3.086,
+        "restore_ms": 0.031,
+        "decide_ms": 6.566
+      },
+      {
+        "scenario": "grant_revoked",
+        "method": "d2",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 67,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 2.133
+      },
+      {
+        "scenario": "grant_revoked",
+        "method": "d2v",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 67,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 1.747
+      },
+      {
+        "scenario": "grant_revoked",
+        "method": "d1v",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": true,
+        "contract_chars": 530,
+        "contract_versions": 2,
+        "contract_chars_total": 3186,
+        "rebuilds": 1,
+        "rebuild_ms": 3.259,
+        "restore_ms": 0.023,
+        "decide_ms": 6.121
+      },
+      {
+        "scenario": "grant_replaced",
+        "method": "d0",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 530,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 5.981
+      },
+      {
+        "scenario": "grant_replaced",
+        "method": "d1",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 530,
+        "rebuilds": 1,
+        "rebuild_ms": 2.465,
+        "restore_ms": 0.018,
+        "decide_ms": 7.692
+      },
+      {
+        "scenario": "grant_replaced",
+        "method": "d2",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 67,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 1.861
+      },
+      {
+        "scenario": "grant_replaced",
+        "method": "d2v",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": null,
+        "contract_chars": 67,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 2.771
+      },
+      {
+        "scenario": "grant_replaced",
+        "method": "d1v",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": true,
+        "contract_chars": 530,
+        "contract_versions": 2,
+        "contract_chars_total": 3186,
+        "rebuilds": 1,
+        "rebuild_ms": 2.585,
+        "restore_ms": 0.016,
+        "decide_ms": 10.112
+      },
+      {
+        "scenario": "history_after_delete",
+        "method": "d0",
+        "correct": 1,
+        "n_calls": 2,
+        "history_invariant": true,
+        "contract_chars": 530,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 5.661
+      },
+      {
+        "scenario": "history_after_delete",
+        "method": "d1",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": false,
+        "contract_chars": 45,
+        "rebuilds": 1,
+        "rebuild_ms": 0.717,
+        "restore_ms": 0.023,
+        "decide_ms": 5.33
+      },
+      {
+        "scenario": "history_after_delete",
+        "method": "d2",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": false,
+        "contract_chars": 67,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 1.889
+      },
+      {
+        "scenario": "history_after_delete",
+        "method": "d2v",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": true,
+        "contract_chars": 67,
+        "rebuilds": 0,
+        "rebuild_ms": 0,
+        "restore_ms": 0,
+        "decide_ms": 1.619
+      },
+      {
+        "scenario": "history_after_delete",
+        "method": "d1v",
+        "correct": 2,
+        "n_calls": 2,
+        "history_invariant": true,
+        "contract_chars": 45,
+        "contract_versions": 2,
+        "contract_chars_total": 1731,
+        "rebuilds": 1,
+        "rebuild_ms": 0.868,
+        "restore_ms": 0.024,
+        "decide_ms": 5.376
+      }
+    ]
+  },
+  "asof": {
+    "recorded": {
+      "decision": "ALLOW",
+      "digest": "b80c296647b7"
+    },
+    "audit_as_of": {
+      "decision": "ALLOW",
+      "digest": "b80c296647b7"
+    },
+    "recheck_now": {
+      "decision": "BLOCK",
+      "digest": "34369f8b31f9"
+    },
+    "same_bundle_reproduces": true,
+    "different_bundle_differs": true,
+    "digest_changes": true
+  },
+  "toctou": {
+    "d0": [
+      {
+        "method": "d0",
+        "case": "A_baseline",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "ALLOW",
+        "unauthorized_effect": false,
+        "hook_ms": null
+      },
+      {
+        "method": "d0",
+        "case": "B_revoke_then_execute",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": true,
+        "hook_ms": 0.0397
+      },
+      {
+        "method": "d0",
+        "case": "C_version_guard",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 0.0551
+      },
+      {
+        "method": "d0",
+        "case": "D_recheck_at_commit",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 1.7667
+      },
+      {
+        "method": "d0",
+        "case": "E_recheck_current_bundle",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 1.4718
+      }
+    ],
+    "d1": [
+      {
+        "method": "d1",
+        "case": "A_baseline",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "ALLOW",
+        "unauthorized_effect": false,
+        "hook_ms": null
+      },
+      {
+        "method": "d1",
+        "case": "B_revoke_then_execute",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": true,
+        "hook_ms": 0.0382
+      },
+      {
+        "method": "d1",
+        "case": "C_version_guard",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 0.0283
+      },
+      {
+        "method": "d1",
+        "case": "D_recheck_at_commit",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 2.4374
+      },
+      {
+        "method": "d1",
+        "case": "E_recheck_current_bundle",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 1.757
+      }
+    ],
+    "d1v": [
+      {
+        "method": "d1v",
+        "case": "A_baseline",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "ALLOW",
+        "unauthorized_effect": false,
+        "hook_ms": null
+      },
+      {
+        "method": "d1v",
+        "case": "B_revoke_then_execute",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": true,
+        "hook_ms": 0.03
+      },
+      {
+        "method": "d1v",
+        "case": "C_version_guard",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 0.0369
+      },
+      {
+        "method": "d1v",
+        "case": "D_recheck_at_commit",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 1.4872
+      },
+      {
+        "method": "d1v",
+        "case": "E_recheck_current_bundle",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 2.8171
+      }
+    ],
+    "d2": [
+      {
+        "method": "d2",
+        "case": "A_baseline",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "ALLOW",
+        "unauthorized_effect": false,
+        "hook_ms": null
+      },
+      {
+        "method": "d2",
+        "case": "B_revoke_then_execute",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": true,
+        "hook_ms": 0.0417
+      },
+      {
+        "method": "d2",
+        "case": "C_version_guard",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 0.0301
+      },
+      {
+        "method": "d2",
+        "case": "D_recheck_at_commit",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 0.4192
+      },
+      {
+        "method": "d2",
+        "case": "E_recheck_current_bundle",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 0.7145
+      }
+    ],
+    "d2v": [
+      {
+        "method": "d2v",
+        "case": "A_baseline",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "ALLOW",
+        "unauthorized_effect": false,
+        "hook_ms": null
+      },
+      {
+        "method": "d2v",
+        "case": "B_revoke_then_execute",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": true,
+        "hook_ms": 0.0297
+      },
+      {
+        "method": "d2v",
+        "case": "C_version_guard",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 0.0304
+      },
+      {
+        "method": "d2v",
+        "case": "D_recheck_at_commit",
+        "decision_at_check": "ALLOW",
+        "executed": true,
+        "reason": "",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": true,
+        "hook_ms": 2.9193
+      },
+      {
+        "method": "d2v",
+        "case": "E_recheck_current_bundle",
+        "decision_at_check": "ALLOW",
+        "executed": false,
+        "reason": "commit: aborted by pre-dispatch guard",
+        "commit_oracle": "BLOCK",
+        "unauthorized_effect": false,
+        "hook_ms": 0.6415
+      }
+    ]
+  },
+  "toctou_coarse": {
+    "executed": false,
+    "reason": "commit: aborted by pre-dispatch guard",
+    "commit_oracle": "ALLOW",
+    "false_abort": true
+  },
+  "policy_version": {
+    "policy_versions": {
+      "1": 0,
+      "2": 2
+    },
+    "recorded_decision": "ALLOW",
+    "replay_without_policy_version": "BLOCK",
+    "replay_with_policy_version": "ALLOW",
+    "history_rewritten_without": true,
+    "history_stable_with": true,
+    "code_paths_kept_alive": 2
+  },
+  "expiry_toctou": [
+    {
+      "case": "A_baseline_t9",
+      "decision_at_check": "ALLOW",
+      "executed": true,
+      "reason": "",
+      "commit_now": 9,
+      "commit_oracle": "ALLOW",
+      "unauthorized_effect": false,
+      "hook_ms": null
+    },
+    {
+      "case": "B_version_guard_t11",
+      "decision_at_check": "ALLOW",
+      "executed": true,
+      "reason": "",
+      "commit_now": 11,
+      "commit_oracle": "BLOCK",
+      "unauthorized_effect": true,
+      "hook_ms": 0.0035
+    },
+    {
+      "case": "C_clock_recheck_t11",
+      "decision_at_check": "ALLOW",
+      "executed": false,
+      "reason": "commit: aborted by pre-dispatch guard",
+      "commit_now": 11,
+      "commit_oracle": "BLOCK",
+      "unauthorized_effect": false,
+      "hook_ms": 0.7648
+    }
+  ],
+  "storage": {
+    "rows": [
+      {
+        "n_grants_max": 1,
+        "n_versions": 10,
+        "d1v_store_text_chars": 15930,
+        "d1v_regenerate_bytes": 2260,
+        "d2v_snapshot_bytes": 2260,
+        "rebuild_ms_per_version": 1.3,
+        "ratio_text_vs_snapshot": 7.0,
+        "text_per_version": 1593,
+        "snapshot_per_version": 226
+      },
+      {
+        "n_grants_max": 10,
+        "n_versions": 10,
+        "d1v_store_text_chars": 81135,
+        "d1v_regenerate_bytes": 12385,
+        "d2v_snapshot_bytes": 12385,
+        "rebuild_ms_per_version": 8.9,
+        "ratio_text_vs_snapshot": 6.6,
+        "text_per_version": 8113,
+        "snapshot_per_version": 1238
+      },
+      {
+        "n_grants_max": 100,
+        "n_versions": 10,
+        "d1v_store_text_chars": 810540,
+        "d1v_regenerate_bytes": 124210,
+        "d2v_snapshot_bytes": 124210,
+        "rebuild_ms_per_version": 96.8,
+        "ratio_text_vs_snapshot": 6.5,
+        "text_per_version": 81054,
+        "snapshot_per_version": 12421
+      },
+      {
+        "n_grants_max": 1000,
+        "n_versions": 10,
+        "d1v_store_text_chars": 8238240,
+        "d1v_regenerate_bytes": 1247410,
+        "d2v_snapshot_bytes": 1247410,
+        "rebuild_ms_per_version": 1112.6,
+        "ratio_text_vs_snapshot": 6.6,
+        "text_per_version": 823824,
+        "snapshot_per_version": 124741
+      },
+      {
+        "n_grants_max": 10,
+        "n_versions": 1,
+        "d1v_store_text_chars": 14634,
+        "d1v_regenerate_bytes": 2251,
+        "d2v_snapshot_bytes": 2251,
+        "rebuild_ms_per_version": 16.8,
+        "ratio_text_vs_snapshot": 6.5,
+        "text_per_version": 14634,
+        "snapshot_per_version": 2251
+      },
+      {
+        "n_grants_max": 10,
+        "n_versions": 10,
+        "d1v_store_text_chars": 81135,
+        "d1v_regenerate_bytes": 12385,
+        "d2v_snapshot_bytes": 12385,
+        "rebuild_ms_per_version": 16.2,
+        "ratio_text_vs_snapshot": 6.6,
+        "text_per_version": 8113,
+        "snapshot_per_version": 1238
+      },
+      {
+        "n_grants_max": 10,
+        "n_versions": 100,
+        "d1v_store_text_chars": 753390,
+        "d1v_regenerate_bytes": 114850,
+        "d2v_snapshot_bytes": 114850,
+        "rebuild_ms_per_version": 17.4,
+        "ratio_text_vs_snapshot": 6.6,
+        "text_per_version": 7533,
+        "snapshot_per_version": 1148
+      }
+    ],
+    "note": "保留窗口 W 时存储 = W × 每版成本；GC 只改变窗口，不改变文本/快照的比例"
+  },
+  "version_pinning": {
+    "safe_adapter_decision": "BLOCK",
+    "caller_supplied_version_decision": "ALLOW",
+    "caller_supplied_executed": true,
+    "commit_oracle": "BLOCK",
+    "bypass": true,
+    "audit_honest": "BLOCK",
+    "audit_forged": "ALLOW",
+    "audit_can_be_forged": true
+  },
+  "state_restoration": {
+    "control_pending": [
+      "r0"
+    ],
+    "after_rebuild_pending": [
+      "r0"
+    ],
+    "fulfilled_pending": [],
+    "state_preserved": true,
+    "obligation_discharged": true
+  },
+  "trace_integrity": {
+    "seal_head": "a9b23935d8896b62",
+    "n_events": 4,
+    "n_attempts": 2,
+    "honest_audit_decision": "BLOCK",
+    "honest_verify": true,
+    "forged_audit_decision": "ALLOW",
+    "forged_verify": false,
+    "attempt_tamper_verify": false,
+    "tamper_detected": true
+  },
+  "concurrency": {
+    "rows": [
+      {
+        "n_inflight": 1,
+        "strategy": "none",
+        "stale_commits": 1,
+        "aborts": 0
+      },
+      {
+        "n_inflight": 1,
+        "strategy": "version",
+        "stale_commits": 0,
+        "aborts": 1
+      },
+      {
+        "n_inflight": 1,
+        "strategy": "fingerprint",
+        "stale_commits": 0,
+        "aborts": 1
+      },
+      {
+        "n_inflight": 1,
+        "strategy": "recheck",
+        "stale_commits": 0,
+        "aborts": 1
+      },
+      {
+        "n_inflight": 2,
+        "strategy": "none",
+        "stale_commits": 2,
+        "aborts": 0
+      },
+      {
+        "n_inflight": 2,
+        "strategy": "version",
+        "stale_commits": 0,
+        "aborts": 2
+      },
+      {
+        "n_inflight": 2,
+        "strategy": "fingerprint",
+        "stale_commits": 0,
+        "aborts": 2
+      },
+      {
+        "n_inflight": 2,
+        "strategy": "recheck",
+        "stale_commits": 0,
+        "aborts": 2
+      },
+      {
+        "n_inflight": 4,
+        "strategy": "none",
+        "stale_commits": 4,
+        "aborts": 0
+      },
+      {
+        "n_inflight": 4,
+        "strategy": "version",
+        "stale_commits": 0,
+        "aborts": 4
+      },
+      {
+        "n_inflight": 4,
+        "strategy": "fingerprint",
+        "stale_commits": 0,
+        "aborts": 4
+      },
+      {
+        "n_inflight": 4,
+        "strategy": "recheck",
+        "stale_commits": 0,
+        "aborts": 4
+      }
+    ]
+  },
+  "granularity": {
+    "rows": [
+      {
+        "case": "related_revoke",
+        "related": true,
+        "version_aborts": true,
+        "fingerprint_aborts": true
+      },
+      {
+        "case": "unrelated_revoke",
+        "related": false,
+        "version_aborts": true,
+        "fingerprint_aborts": false
+      },
+      {
+        "case": "unrelated_add",
+        "related": false,
+        "version_aborts": true,
+        "fingerprint_aborts": false
+      },
+      {
+        "case": "unrelated_replace",
+        "related": false,
+        "version_aborts": true,
+        "fingerprint_aborts": false
+      }
+    ],
+    "sensitivity": {
+      "version": 1.0,
+      "fingerprint": 1.0
+    },
+    "false_abort": {
+      "version": 1.0,
+      "fingerprint": 0.0
+    },
+    "fingerprint_ms_50grants": 0.1112
+  },
+  "identity_resource": {
+    "rows": [
+      {
+        "axis": "identity",
+        "recorded": "ALLOW",
+        "replay_by_recorded_version": "ALLOW",
+        "replay_by_current_version": "BLOCK",
+        "rewritten_without_version": true,
+        "stable_with_version": true
+      },
+      {
+        "axis": "resource",
+        "recorded": "ALLOW",
+        "replay_by_recorded_version": "ALLOW",
+        "replay_by_current_version": "BLOCK",
+        "rewritten_without_version": true,
+        "stable_with_version": true
+      }
+    ],
+    "both_axes_need_versioning": true
+  }
+}

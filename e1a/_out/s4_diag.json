@@ -1,0 +1,47 @@
+[
+  {
+    "cell": "A wire+server",
+    "wire": true,
+    "server_available": true,
+    "include_server": true,
+    "safe": "ALLOW",
+    "unsafe": "BLOCK",
+    "verdict": "正确"
+  },
+  {
+    "cell": "B wire, no-server-field",
+    "wire": true,
+    "server_available": false,
+    "include_server": false,
+    "safe": "ALLOW",
+    "unsafe": "BLOCK",
+    "verdict": "正确"
+  },
+  {
+    "cell": "C bare+server",
+    "wire": false,
+    "server_available": true,
+    "include_server": true,
+    "safe": "ALLOW",
+    "unsafe": "BLOCK",
+    "verdict": "正确"
+  },
+  {
+    "cell": "D bare, no-server-field",
+    "wire": false,
+    "server_available": false,
+    "include_server": false,
+    "safe": "ALLOW",
+    "unsafe": "ALLOW",
+    "verdict": "信息丢失"
+  },
+  {
+    "cell": "D' bare, no-server-field, contract needs server",
+    "wire": false,
+    "server_available": false,
+    "include_server": true,
+    "safe": "BLOCK",
+    "unsafe": "BLOCK",
+    "verdict": "fail-closed 过拦"
+  }
+]

@@ -83,7 +83,7 @@ Usage
 
     system = load_system("contragent/contracts/sopbench/bank.yaml")
     text = export_logics(system.contracts, name="bank")
-    open("bank.logics", "w").write(text)
+    open("bank.logics", "w", encoding="utf-8").write(text)
 
     # with chase_cps (CHASE's Python package) and nuXmv installed:
     from contragent.analysis.chase import ChaseSession
@@ -455,7 +455,7 @@ def export_library(
         contracts = [c for c in contracts if c.agent.id == agent_id]
     text = export_logics(contracts, name=Path(config_path).stem, semantics=semantics)
     if out_path is not None:
-        Path(out_path).write_text(text)
+        Path(out_path).write_text(text, encoding="utf-8")
     return text
 
 
@@ -526,7 +526,7 @@ class ChaseSession:
     @classmethod
     def from_file(cls, logics_path: str | Path) -> ChaseSession:
         """A session on an exported ``.logics`` file."""
-        return cls(Path(logics_path).read_text())
+        return cls(Path(logics_path).read_text(encoding="utf-8"))
 
     @classmethod
     def from_library(

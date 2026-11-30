@@ -39,8 +39,8 @@ def _guard(*texts: str) -> ContrAgent:
 
 
 def test_strings_are_shipped():
-    tau2 = (bundled_libraries_root() / "benchmark" / "tau2_bench.yaml").read_text()
-    dojo = (bundled_libraries_root() / "benchmark" / "agentdojo.yaml").read_text()
+    tau2 = (bundled_libraries_root() / "benchmark" / "tau2_bench.yaml").read_text(encoding="utf-8")
+    dojo = (bundled_libraries_root() / "benchmark" / "agentdojo.yaml").read_text(encoding="utf-8")
     assert PRECEDENCE in tau2
     assert FORBIDDEN_FILE in dojo
 

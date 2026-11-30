@@ -177,7 +177,7 @@ class Trace:
         Args:
             path: Destination file path.
         """
-        Path(path).write_text(self.to_json())
+        Path(path).write_text(self.to_json(), encoding="utf-8")
 
     @classmethod
     def from_dict(cls, data: dict) -> Trace:
@@ -216,5 +216,5 @@ class Trace:
         Returns:
             A new ``Trace`` instance.
         """
-        data = json.loads(Path(path).read_text())
+        data = json.loads(Path(path).read_text(encoding="utf-8"))
         return cls.from_dict(data)

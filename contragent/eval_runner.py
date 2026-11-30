@@ -94,7 +94,7 @@ def discover_cases(path: Path) -> list[EvalCase]:
     cases: list[EvalCase] = []
     for f in files:
         try:
-            data = json.loads(f.read_text())
+            data = json.loads(f.read_text(encoding="utf-8"))
             # Accept BOTH wire formats:
             #   - OTLP export (``resourceSpans``) — what OTel collectors emit.
             #   - ContrAgent-native ``Trace.to_dict()`` (``events``) — what the

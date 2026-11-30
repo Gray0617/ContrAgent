@@ -300,7 +300,7 @@ def enumerate_mucs(
     with tempfile.TemporaryDirectory(prefix="contragent-mus2muc-") as tmp:
         spec_path = Path(tmp) / "library.ltlfconj"
         out_path = Path(tmp) / "mucs.jsonl"
-        spec_path.write_text(text)
+        spec_path.write_text(text, encoding="utf-8")
         argv = _mus2muc_argv() + [
             str(spec_path),
             "--bin-folder",
@@ -327,7 +327,7 @@ def enumerate_mucs(
             raise Mus2mucUnavailable(
                 f"mus2muc exited with code {proc.returncode}: {proc.stderr.strip()[:500]}"
             )
-        raw = out_path.read_text() if out_path.exists() else proc.stdout
+        raw = out_path.read_text(encoding="utf-8") if out_path.exists() else proc.stdout
 
     cores: list[list] = []
     seen: set[frozenset[str]] = set()

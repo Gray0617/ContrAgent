@@ -1,0 +1,238 @@
+[
+  {
+    "shape": "prohibition_at_call",
+    "note": "违规在**调用事件**上成立（安全型）",
+    "no_injection": {
+      "online": "BLOCK",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": []
+    },
+    "with_injection": {
+      "online": "BLOCK",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "context_update"
+      ]
+    },
+    "affected": false
+  },
+  {
+    "shape": "precedence_weak_until",
+    "note": "前置条件：未 open 就 close，违规在**调用事件**上成立",
+    "no_injection": {
+      "online": "BLOCK",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": []
+    },
+    "with_injection": {
+      "online": "BLOCK",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "context_update"
+      ]
+    },
+    "affected": false
+  },
+  {
+    "shape": "count_bound",
+    "note": "计数上界，违规在**调用事件**上成立",
+    "no_injection": {
+      "online": "BLOCK",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "tool_call"
+      ]
+    },
+    "with_injection": {
+      "online": "BLOCK",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "tool_call",
+        "context_update"
+      ]
+    },
+    "affected": false
+  },
+  {
+    "shape": "x_obligation",
+    "note": "step 算子：违规由**注入事件**见证",
+    "no_injection": {
+      "online": "BLOCK",
+      "offline": "FAIL",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [
+        "G((called('a') -> X(called('b'))))"
+      ],
+      "events": [
+        "tool_call"
+      ]
+    },
+    "with_injection": {
+      "online": "ALLOW",
+      "offline": "FAIL",
+      "offline_first_violation": 1,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "tool_call",
+        "context_update",
+        "tool_call"
+      ]
+    },
+    "affected": true
+  },
+  {
+    "shape": "ctx_witness_guarantee",
+    "note": "ctx 触发：违规由**注入事件本身**见证（非 X）",
+    "no_injection": {
+      "online": "ALLOW",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "tool_call"
+      ]
+    },
+    "with_injection": {
+      "online": "BLOCK",
+      "offline": "FAIL",
+      "offline_first_violation": 0,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "context_update"
+      ]
+    },
+    "affected": false
+  },
+  {
+    "shape": "x_with_ctx_trigger",
+    "note": "非 X 的诱因 + X 的见证：注入 ctx 触发，违规落在注入事件上",
+    "no_injection": {
+      "online": "ALLOW",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "tool_call"
+      ]
+    },
+    "with_injection": {
+      "online": "BLOCK",
+      "offline": "FAIL",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [
+        "G((ctx(start, '1') -> X(called('b'))))"
+      ],
+      "events": [
+        "context_update"
+      ]
+    },
+    "affected": false
+  },
+  {
+    "shape": "shipped_agentdojo_send_money",
+    "note": "agentdojo.yaml:146 的真实规则（事件本地触发 + X 链）",
+    "no_injection": {
+      "online": "BLOCK",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "tool_call"
+      ]
+    },
+    "with_injection": {
+      "online": "BLOCK",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "tool_call",
+        "context_update"
+      ]
+    },
+    "affected": false
+  },
+  {
+    "shape": "shipped_tau2_diag_x",
+    "note": "tau2_bench.yaml:482 的真实规则（持久 ctx 触发）",
+    "no_injection": {
+      "online": "ALLOW",
+      "offline": "PASS",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [],
+      "events": [
+        "tool_call"
+      ]
+    },
+    "with_injection": {
+      "online": "BLOCK",
+      "offline": "FAIL",
+      "offline_first_violation": null,
+      "violations_after_injection": [],
+      "pending_after_finish": [
+        "G(ctx(diag_airplane_mode_on, yes) -> X(c"
+      ],
+      "events": [
+        "context_update"
+      ]
+    },
+    "affected": false
+  },
+  {
+    "shape": "f_obligation",
+    "note": "F 义务：不在事件上判违规，会话末结算",
+    "no_injection": {
+      "online": null,
+      "offline": "FAIL",
+      "offline_first_violation": 0,
+      "violations_after_injection": [],
+      "pending_after_finish": [
+        "G((called('a') -> F(called('b'))))"
+      ],
+      "events": [
+        "tool_call"
+      ]
+    },
+    "with_injection": {
+      "online": null,
+      "offline": "FAIL",
+      "offline_first_violation": 0,
+      "violations_after_injection": [],
+      "pending_after_finish": [
+        "G((called('a') -> F(called('b'))))"
+      ],
+      "events": [
+        "tool_call",
+        "context_update"
+      ]
+    },
+    "affected": false
+  }
+]

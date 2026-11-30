@@ -212,7 +212,7 @@ def _resolve_include_spec(spec: str, base_dir: Path) -> Path:
             raise ConfigError(f"include: {spec!r} resolves outside the shipped libraries") from e
         if not candidate.exists():
             available = sorted(
-                f"{_BUNDLED_PREFIX}{p.relative_to(root).with_suffix('')}"
+                f"{_BUNDLED_PREFIX}{p.relative_to(root).with_suffix('').as_posix()}"
                 for p in root.rglob("*.yaml")
             )
             raise ConfigError(f"include: library not found: {spec!r}. Available: {available}")
@@ -233,7 +233,7 @@ def _load_included_contracts(
         raise ConfigError(f"include: cycle detected: {' -> '.join([*_seen, spec])}")
     path = _resolve_include_spec(spec, base_dir)
     try:
-        with open(path) as f:
+        with open(path, encoding="utf-8") as f:
             raw = yaml.safe_load(f)
     except yaml.YAMLError as e:
         raise ConfigError(f"include {spec!r}: invalid YAML in {path}: {e}") from e
@@ -283,7 +283,10 @@ def load_config(path: str | Path) -> ContrAgentConfig:
     if not path.exists():
         raise FileNotFoundError(f"Library file not found: {path}")
     try:
-        with open(path) as f:
+        # utf-8 explicitly: a library's ``desc`` is shown to the agent and is
+        # routinely non-ASCII, while the platform default is not utf-8 on
+        # every platform (GBK on a Chinese Windows, for one).
+        with open(path, encoding="utf-8") as f:
             raw = yaml.safe_load(f)
     except yaml.YAMLError as e:
         raise ConfigError(f"Invalid YAML: {e}") from e

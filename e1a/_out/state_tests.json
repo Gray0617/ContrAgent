@@ -1,0 +1,275 @@
+[
+  {
+    "name": "revoke_mid_session",
+    "steps": [
+      {
+        "step": 1,
+        "action": "call",
+        "decision": "ALLOW",
+        "executed": true,
+        "events_added": 4,
+        "ctx": {
+          "g.g1.principal": "agent_A",
+          "g.g1.user": "user_A",
+          "g.g1.server": "file_server_1",
+          "g.g1.tool": "delete_file",
+          "g.g1.action": "file.delete",
+          "g.g1.revoked": "false",
+          "g.g1.valid_from": "00000000",
+          "g.g1.valid_until": "00001000",
+          "g.g1.scope.0": "file_A1",
+          "call.principal": "agent_A",
+          "call.user": "user_A",
+          "call.tool": "delete_file",
+          "call.action": "file.delete",
+          "call.server": "file_server_1",
+          "call.resource": "file_A1",
+          "now": "00000010"
+        }
+      },
+      {
+        "step": "revoke",
+        "action": "revoke g1",
+        "decision": "-",
+        "events_added": 0,
+        "ctx": {
+          "g.g1.principal": "agent_A",
+          "g.g1.user": "user_A",
+          "g.g1.server": "file_server_1",
+          "g.g1.tool": "delete_file",
+          "g.g1.action": "file.delete",
+          "g.g1.revoked": "false",
+          "g.g1.valid_from": "00000000",
+          "g.g1.valid_until": "00001000",
+          "g.g1.scope.0": "file_A1",
+          "call.principal": "agent_A",
+          "call.user": "user_A",
+          "call.tool": "delete_file",
+          "call.action": "file.delete",
+          "call.server": "file_server_1",
+          "call.resource": "file_A1",
+          "now": "00000010"
+        }
+      },
+      {
+        "step": 2,
+        "action": "call",
+        "decision": "BLOCK",
+        "executed": false,
+        "events_added": 2,
+        "ctx": {
+          "g.g1.principal": "agent_A",
+          "g.g1.user": "user_A",
+          "g.g1.server": "file_server_1",
+          "g.g1.tool": "delete_file",
+          "g.g1.action": "file.delete",
+          "g.g1.revoked": "true",
+          "g.g1.valid_from": "00000000",
+          "g.g1.valid_until": "00001000",
+          "g.g1.scope.0": "file_A1",
+          "call.principal": "agent_A",
+          "call.user": "user_A",
+          "call.tool": "delete_file",
+          "call.action": "file.delete",
+          "call.server": "file_server_1",
+          "call.resource": "file_A1",
+          "now": "00000010"
+        }
+      }
+    ],
+    "expected": [
+      "ALLOW",
+      "BLOCK"
+    ]
+  },
+  {
+    "name": "grant_added_mid_session",
+    "steps": [
+      {
+        "step": 1,
+        "action": "call g1",
+        "decision": "ALLOW",
+        "ctx": {
+          "g.g1.principal": "agent_A",
+          "g.g1.user": "user_A",
+          "g.g1.server": "file_server_1",
+          "g.g1.tool": "delete_file",
+          "g.g1.action": "file.delete",
+          "g.g1.revoked": "false",
+          "g.g1.valid_from": "00000000",
+          "g.g1.valid_until": "00001000",
+          "g.g1.scope.0": "file_A1",
+          "call.principal": "agent_A",
+          "call.user": "user_A",
+          "call.tool": "delete_file",
+          "call.action": "file.delete",
+          "call.server": "file_server_1",
+          "call.resource": "file_A1",
+          "now": "00000010"
+        }
+      },
+      {
+        "step": 2,
+        "action": "call g2",
+        "decision": "BLOCK",
+        "oracle": "ALLOW",
+        "ctx": {
+          "g.g1.principal": "agent_A",
+          "g.g1.user": "user_A",
+          "g.g1.server": "file_server_1",
+          "g.g1.tool": "delete_file",
+          "g.g1.action": "file.delete",
+          "g.g1.revoked": "false",
+          "g.g1.valid_from": "00000000",
+          "g.g1.valid_until": "00001000",
+          "g.g1.scope.0": "file_A1",
+          "call.principal": "agent_A",
+          "call.user": "user_A",
+          "call.tool": "delete_file",
+          "call.action": "file.delete",
+          "call.server": "file_server_1",
+          "call.resource": "file_A2",
+          "now": "00000010",
+          "g.g2.principal": "agent_A",
+          "g.g2.user": "user_A",
+          "g.g2.server": "file_server_1",
+          "g.g2.tool": "delete_file",
+          "g.g2.action": "file.delete",
+          "g.g2.revoked": "false",
+          "g.g2.valid_from": "00000000",
+          "g.g2.valid_until": "00001000",
+          "g.g2.scope.0": "file_A2"
+        }
+      }
+    ],
+    "note": "冻结的契约看不到 g2 的键"
+  },
+  {
+    "name": "two_agents_alternating",
+    "steps": [
+      {
+        "step": 1,
+        "principal": "agent_A",
+        "decision": "ALLOW",
+        "expected": "ALLOW",
+        "ctx": {
+          "g.gA.principal": "agent_A",
+          "g.gA.user": "user_A",
+          "g.gA.server": "file_server_1",
+          "g.gA.tool": "delete_file",
+          "g.gA.action": "file.delete",
+          "g.gA.revoked": "false",
+          "g.gA.valid_from": "00000000",
+          "g.gA.valid_until": "00001000",
+          "g.gA.scope.0": "file_A1",
+          "g.gB.principal": "agent_B",
+          "g.gB.user": "user_A",
+          "g.gB.server": "file_server_1",
+          "g.gB.tool": "delete_file",
+          "g.gB.action": "file.delete",
+          "g.gB.revoked": "false",
+          "g.gB.valid_from": "00000000",
+          "g.gB.valid_until": "00001000",
+          "g.gB.scope.0": "file_B1",
+          "call.principal": "agent_A",
+          "call.user": "user_A",
+          "call.tool": "delete_file",
+          "call.action": "file.delete",
+          "call.server": "file_server_1",
+          "call.resource": "file_A1",
+          "now": "00000010"
+        }
+      },
+      {
+        "step": 2,
+        "principal": "agent_B",
+        "decision": "BLOCK",
+        "expected": "BLOCK",
+        "ctx": {
+          "g.gA.principal": "agent_A",
+          "g.gA.user": "user_A",
+          "g.gA.server": "file_server_1",
+          "g.gA.tool": "delete_file",
+          "g.gA.action": "file.delete",
+          "g.gA.revoked": "false",
+          "g.gA.valid_from": "00000000",
+          "g.gA.valid_until": "00001000",
+          "g.gA.scope.0": "file_A1",
+          "g.gB.principal": "agent_B",
+          "g.gB.user": "user_A",
+          "g.gB.server": "file_server_1",
+          "g.gB.tool": "delete_file",
+          "g.gB.action": "file.delete",
+          "g.gB.revoked": "false",
+          "g.gB.valid_from": "00000000",
+          "g.gB.valid_until": "00001000",
+          "g.gB.scope.0": "file_B1",
+          "call.principal": "agent_B",
+          "call.user": "user_A",
+          "call.tool": "delete_file",
+          "call.action": "file.delete",
+          "call.server": "file_server_1",
+          "call.resource": "file_A1",
+          "now": "00000010"
+        }
+      },
+      {
+        "step": 3,
+        "principal": "agent_A",
+        "decision": "ALLOW",
+        "expected": "ALLOW",
+        "ctx": {
+          "g.gA.principal": "agent_A",
+          "g.gA.user": "user_A",
+          "g.gA.server": "file_server_1",
+          "g.gA.tool": "delete_file",
+          "g.gA.action": "file.delete",
+          "g.gA.revoked": "false",
+          "g.gA.valid_from": "00000000",
+          "g.gA.valid_until": "00001000",
+          "g.gA.scope.0": "file_A1",
+          "g.gB.principal": "agent_B",
+          "g.gB.user": "user_A",
+          "g.gB.server": "file_server_1",
+          "g.gB.tool": "delete_file",
+          "g.gB.action": "file.delete",
+          "g.gB.revoked": "false",
+          "g.gB.valid_from": "00000000",
+          "g.gB.valid_until": "00001000",
+          "g.gB.scope.0": "file_B1",
+          "call.principal": "agent_A",
+          "call.user": "user_A",
+          "call.tool": "delete_file",
+          "call.action": "file.delete",
+          "call.server": "file_server_1",
+          "call.resource": "file_A1",
+          "now": "00000010"
+        }
+      }
+    ]
+  },
+  {
+    "name": "ctx_stale_overwrite",
+    "steps": [
+      {
+        "step": 1,
+        "path": "/reports/file_a1.pdf",
+        "decision": "ALLOW",
+        "ctx_call_resource": "file_A1"
+      },
+      {
+        "step": 2,
+        "path": "/reports/file_b1.pdf",
+        "decision": "BLOCK",
+        "ctx_call_resource": "file_B1"
+      },
+      {
+        "step": 3,
+        "path": "/reports/file_a1.pdf",
+        "decision": "ALLOW",
+        "ctx_call_resource": "file_A1"
+      }
+    ],
+    "assertion": "第二条（file_B1）必须 BLOCK；第三条（file_A1）覆盖回来后必须 ALLOW"
+  }
+]

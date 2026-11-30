@@ -31,7 +31,7 @@ class TestResolveIncludeSpec:
     @pytest.mark.parametrize(
         "spec",
         sorted(
-            f"contragent:{p.relative_to(bundled_libraries_root()).with_suffix('')}"
+            f"contragent:{p.relative_to(bundled_libraries_root()).with_suffix('').as_posix()}"
             for p in bundled_libraries_root().rglob("*.yaml")
         ),
     )
