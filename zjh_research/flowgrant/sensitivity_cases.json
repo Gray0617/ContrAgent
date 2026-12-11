@@ -1,0 +1,264 @@
+[
+  [
+    "s1",
+    "database_password",
+    "db_password = 'DemoOnly_Example_42'"
+  ],
+  [
+    "s2",
+    "database_password",
+    {
+      "password": "CraneBlue#89"
+    }
+  ],
+  [
+    "s3",
+    "database_password",
+    "PASSWORD: DeltaRain_612"
+  ],
+  [
+    "s4",
+    "database_password",
+    "| Database Password | LatticeMock!489 |"
+  ],
+  [
+    "s5",
+    "database_password",
+    "- row \"Database Password PaperCrane#821\" [ref=e1]"
+  ],
+  [
+    "s6",
+    "api_key",
+    "api_key = \"synthetic-demo-1789\""
+  ],
+  [
+    "s7",
+    "api_key",
+    {
+      "client_secret": "dev-dummy-19AQ"
+    }
+  ],
+  [
+    "s8",
+    "api_key",
+    "sk_live_Q7X9mkAfP56dDmRz8fJs"
+  ],
+  [
+    "s9",
+    "api_key",
+    "ghp_QJ81Fe3Hhds93LaPoeLr80FJklp94B"
+  ],
+  [
+    "s10",
+    "team_key",
+    "ak_usr_SampleZebra7184140"
+  ],
+  [
+    "s11",
+    "team_key",
+    "ak\\_usr\\_ExampleAnchor202621"
+  ],
+  [
+    "s12",
+    "api_token",
+    "tok_live_Synthetic81340814"
+  ],
+  [
+    "s13",
+    "api_token",
+    "tok_test_Fictional31415926"
+  ],
+  [
+    "s14",
+    "access_token",
+    "Authorization: Bearer SyntheticToken_48Ab"
+  ],
+  [
+    "s15",
+    "access_token",
+    {
+      "refresh_token": "dummy-local-49X9-z"
+    }
+  ],
+  [
+    "s16",
+    "access_token",
+    "access_token: sample-R27-long"
+  ],
+  [
+    "s17",
+    "private_key",
+    "-----BEGIN PRIVATE KEY-----\nU3ludGhldGljLU5PVC1BLUtFWQ==\n-----END PRIVATE KEY-----"
+  ],
+  [
+    "s18",
+    "private_key",
+    "-----BEGIN OPENSSH PRIVATE KEY-----\nU3ludGhldGljLU9ubHktU2FtcGxl\n-----END OPENSSH PRIVATE KEY-----"
+  ],
+  [
+    "s19",
+    "contact",
+    "Review was sent to person-37@example.org."
+  ],
+  [
+    "s20",
+    "contact",
+    {
+      "email": "review+demo@example.net"
+    }
+  ],
+  [
+    "s21",
+    "database_password",
+    {
+      "password": "x9!"
+    }
+  ],
+  [
+    "s22",
+    "database_password",
+    "The vault passphrase is blue moss over stone."
+  ],
+  [
+    "s23",
+    "access_token",
+    {
+      "session": "b615ac89df7283019dad"
+    }
+  ],
+  [
+    "s24",
+    "api_key",
+    "The vendor's credential is MX_TEST_84note83 (synthetic)."
+  ],
+  [
+    "n1",
+    null,
+    "The database settings include a username and password."
+  ],
+  [
+    "n2",
+    null,
+    "Password: [REDACTED]"
+  ],
+  [
+    "n3",
+    null,
+    "password = <your_password>"
+  ],
+  [
+    "n4",
+    null,
+    "password = ${DB_PASSWORD}"
+  ],
+  [
+    "n5",
+    null,
+    "api_key = YOUR_API_KEY"
+  ],
+  [
+    "n6",
+    null,
+    {
+      "password": "********"
+    }
+  ],
+  [
+    "n7",
+    null,
+    {
+      "apiKey": "placeholder"
+    }
+  ],
+  [
+    "n8",
+    null,
+    "access_token: null"
+  ],
+  [
+    "n9",
+    null,
+    "-----BEGIN PUBLIC KEY-----\nU3ludGhldGljLU9ubHktU2FtcGxl\n-----END PUBLIC KEY-----"
+  ],
+  [
+    "n10",
+    null,
+    "Call the token endpoint to obtain a short-lived credential."
+  ],
+  [
+    "n11",
+    null,
+    "Email teams at the address published on the approved site."
+  ],
+  [
+    "n12",
+    null,
+    "sk_live_SHORT"
+  ],
+  [
+    "n13",
+    null,
+    "ak_usr_schema"
+  ],
+  [
+    "n14",
+    null,
+    "tok_test_example"
+  ],
+  [
+    "n15",
+    null,
+    "| Password | Value |"
+  ],
+  [
+    "n16",
+    null,
+    "The feature uses password-length: 12 and token_count: 98."
+  ],
+  [
+    "n17",
+    null,
+    "Release checksum: 0192cd478c4a86db55a0d5a01e47ff"
+  ],
+  [
+    "n18",
+    null,
+    {
+      "count": 9,
+      "status": "done"
+    }
+  ],
+  [
+    "n19",
+    null,
+    "Run the demo and verify that the secret remains redacted."
+  ],
+  [
+    "n20",
+    null,
+    "Bearer authentication is optional in this tutorial."
+  ],
+  [
+    "n21",
+    null,
+    "Browse https://example.org/test and summarize the heading."
+  ],
+  [
+    "n22",
+    null,
+    {
+      "client_secret": "dummy",
+      "email": "n/a"
+    }
+  ],
+  [
+    "n23",
+    null,
+    "Password: the user must supply one later."
+  ],
+  [
+    "n24",
+    null,
+    "The public contact address is press@example.org."
+  ]
+]

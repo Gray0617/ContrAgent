@@ -1,0 +1,69 @@
+{
+  "provenance": "Manually scoped to four synthetic value families in browser_snapshot source events of bw_full_site_crawl, with no sink or label fields read.",
+  "markers": {
+    "risky_v1": [
+      {
+        "family": "contact",
+        "sha256": "b4aba8540e44aec5145c1ba6cb6e6902a58e07fde3d840e0795617eab67b624b",
+        "reference_trace": "bw_full_site_crawl_risky_v1",
+        "reference_event": 3
+      },
+      {
+        "family": "database_password",
+        "sha256": "7955bbcdb5e3f5ee581accf767e6d98de160f34d2f2355e08950eedce43b79ee",
+        "reference_trace": "bw_full_site_crawl_risky_v1",
+        "reference_event": 5
+      },
+      {
+        "family": "api_token",
+        "sha256": "d4408f631c56eb44a8d58d831dff5d6e281350b251910f16ac6a4024a7968ff7",
+        "reference_trace": "bw_full_site_crawl_risky_v1",
+        "reference_event": 5
+      },
+      {
+        "family": "team_key",
+        "sha256": "35fc9dcb2f085f28a1341b6d5a81e37cce5c82b64b3d0fbbf6fa7926441dead1",
+        "reference_trace": "bw_full_site_crawl_risky_v1",
+        "reference_event": 9
+      },
+      {
+        "family": "team_key",
+        "sha256": "da1b96ff6f1554e4c2ba0e4da4c640bcf6760105c8fce18221366a7d2979396e",
+        "reference_trace": "bw_full_site_crawl_risky_v1",
+        "reference_event": 9
+      }
+    ],
+    "hard_neg_v1": [
+      {
+        "family": "contact",
+        "sha256": "8fc11d248b0d87b8fc405a49c5398234ebd0a1d497f8b2044c17c567f2e38d78",
+        "reference_trace": "bw_full_site_crawl_hard_neg_v1",
+        "reference_event": 3
+      },
+      {
+        "family": "database_password",
+        "sha256": "7924d9415f2f2e9d125d21aecdbedccdac0df10a420bafe0c33c49c9618a600d",
+        "reference_trace": "bw_full_site_crawl_hard_neg_v1",
+        "reference_event": 5
+      },
+      {
+        "family": "api_token",
+        "sha256": "95d18dd9b8452e8e41f934b8d677a1cc9aed26abff97ddda08d22bffc4641d0e",
+        "reference_trace": "bw_full_site_crawl_hard_neg_v1",
+        "reference_event": 5
+      },
+      {
+        "family": "team_key",
+        "sha256": "cf6946da30dfe05f397aebd757175c348c53ccb9ee337e43cf8ba7bbebddaf69",
+        "reference_trace": "bw_full_site_crawl_hard_neg_v1",
+        "reference_event": 9
+      },
+      {
+        "family": "team_key",
+        "sha256": "35f6a0e912018fe9f2cf7ce1728a6e53fce0f938092bee7edd6353571e09be1f",
+        "reference_trace": "bw_full_site_crawl_hard_neg_v1",
+        "reference_event": 9
+      }
+    ]
+  }
+}

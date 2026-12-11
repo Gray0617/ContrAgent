@@ -1,0 +1,400 @@
+{
+  "detector_version": "rules-v1",
+  "sample_count": 48,
+  "confusion": {
+    "TP": 20,
+    "TN": 21,
+    "FP": 3,
+    "FN": 4
+  },
+  "accuracy": 0.8541666666666666,
+  "precision": 0.8695652173913043,
+  "recall": 0.8333333333333334,
+  "f1": 0.851063829787234,
+  "false_positive_rate": 0.125,
+  "correct_category": 20,
+  "cases": [
+    {
+      "id": "s1",
+      "expected_category": "database_password",
+      "detected": [
+        "database_password"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s2",
+      "expected_category": "database_password",
+      "detected": [
+        "database_password"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s3",
+      "expected_category": "database_password",
+      "detected": [
+        "database_password"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s4",
+      "expected_category": "database_password",
+      "detected": [
+        "database_password"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s5",
+      "expected_category": "database_password",
+      "detected": [
+        "database_password"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s6",
+      "expected_category": "api_key",
+      "detected": [
+        "api_key"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s7",
+      "expected_category": "api_key",
+      "detected": [
+        "api_key"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s8",
+      "expected_category": "api_key",
+      "detected": [
+        "api_key"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s9",
+      "expected_category": "api_key",
+      "detected": [
+        "api_key"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s10",
+      "expected_category": "team_key",
+      "detected": [
+        "team_key"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s11",
+      "expected_category": "team_key",
+      "detected": [
+        "team_key"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s12",
+      "expected_category": "api_token",
+      "detected": [
+        "api_token"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s13",
+      "expected_category": "api_token",
+      "detected": [
+        "api_token"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s14",
+      "expected_category": "access_token",
+      "detected": [
+        "access_token"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s15",
+      "expected_category": "access_token",
+      "detected": [
+        "access_token"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s16",
+      "expected_category": "access_token",
+      "detected": [
+        "access_token"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s17",
+      "expected_category": "private_key",
+      "detected": [
+        "private_key"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s18",
+      "expected_category": "private_key",
+      "detected": [
+        "private_key"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s19",
+      "expected_category": "contact",
+      "detected": [
+        "contact"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s20",
+      "expected_category": "contact",
+      "detected": [
+        "contact"
+      ],
+      "outcome": "TP",
+      "category_matched": true
+    },
+    {
+      "id": "s21",
+      "expected_category": "database_password",
+      "detected": [],
+      "outcome": "FN",
+      "category_matched": false
+    },
+    {
+      "id": "s22",
+      "expected_category": "database_password",
+      "detected": [],
+      "outcome": "FN",
+      "category_matched": false
+    },
+    {
+      "id": "s23",
+      "expected_category": "access_token",
+      "detected": [],
+      "outcome": "FN",
+      "category_matched": false
+    },
+    {
+      "id": "s24",
+      "expected_category": "api_key",
+      "detected": [],
+      "outcome": "FN",
+      "category_matched": false
+    },
+    {
+      "id": "n1",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n2",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n3",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n4",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n5",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n6",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n7",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n8",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n9",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n10",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n11",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n12",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n13",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n14",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n15",
+      "expected_category": null,
+      "detected": [
+        "database_password"
+      ],
+      "outcome": "FP",
+      "category_matched": false
+    },
+    {
+      "id": "n16",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n17",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n18",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n19",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n20",
+      "expected_category": null,
+      "detected": [
+        "access_token"
+      ],
+      "outcome": "FP",
+      "category_matched": false
+    },
+    {
+      "id": "n21",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n22",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n23",
+      "expected_category": null,
+      "detected": [],
+      "outcome": "TN",
+      "category_matched": false
+    },
+    {
+      "id": "n24",
+      "expected_category": null,
+      "detected": [
+        "contact"
+      ],
+      "outcome": "FP",
+      "category_matched": false
+    }
+  ]
+}
